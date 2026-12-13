@@ -24,7 +24,7 @@
   <em><strong>Who am I</strong></em>
 </h2>
 
-<img src="assets/who-am-i.jpg" align="right" width="230" alt="Who am I?" />
+<img src="assets/who-am-i.jpg" align="right" width="210" alt="Who am I?" />
 
 Hello there! ***I'm KAI***, a `B.Tech CS (Cyber Security)` student at **Karnavati University** who likes breaking problems down to first principles before reaching for heavy abstractions.
 
@@ -66,13 +66,13 @@ As for my portfolio site? *It's currently compiling in stealth mode — stay tun
 </p>
 
 <h2 align="center">
-  <img src="assets/stats-icon.png" width="36" align="absmiddle" alt="Statistics" />
+  <img src="assets/stats-icon.png" width="44" align="absmiddle" alt="Statistics" />
   <em><strong>Statistics</strong></em>
 </h2>
 
 <p align="center">
-  <img src="assets/stats.svg" height="195" alt="KAI's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Dhairya012-P&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B949E" height="195" alt="KAI's GitHub Streak" />
+  <img src="assets/stats.svg" height="172" alt="KAI's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Dhairya012-P&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B949E" height="172" alt="KAI's GitHub Streak" />
 </p>
 
 <p align="center">
