@@ -71,8 +71,8 @@ As for my portfolio site? *It's currently compiling in stealth mode — stay tun
 </h2>
 
 <p align="center">
-  <img src="assets/stats.svg" height="172" alt="KAI's GitHub Stats" />
-  <img src="https://streak-stats.demolab.com?user=Dhairya012-P&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B949E" height="172" alt="KAI's GitHub Streak" />
+  <img src="assets/stats.svg" width="46%" alt="KAI's GitHub Stats" />
+  <img src="https://streak-stats.demolab.com?user=Dhairya012-P&disable_animations=true&background=000000&border=30363D&stroke=30363D&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B949E" width="49%" alt="KAI's GitHub Streak" />
 </p>
 
 <p align="center">
