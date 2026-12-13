@@ -26,23 +26,20 @@
 
 <img src="assets/who-am-i.jpg" align="right" width="200" alt="Who am I?" />
 
-Hello there! ***I'm KAI***, a `B.Tech CS (Cyber Security)` student at **Karnavati University** who likes breaking problems down to first principles before reaching for heavy abstractions.
+> **Hello there! *I'm `KAI`* — a `B.Tech CS (Cyber Security)` student at `Karnavati University` who breaks problems down to first principles before reaching for heavy abstractions.**
 
-I enjoy building **zero-dependency security tooling** and **full-stack applications**—right now I'm focused on [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (pure Python stdlib LAN discovery & Layer-2 auditing) alongside projects like [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
+I build **zero-dependency security tooling** and **full-stack applications**—currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (pure Python stdlib LAN discovery & Layer-2 auditing) alongside [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
 
-As for my portfolio site? *It's currently compiling in stealth mode — stay tuned, because when it drops, it'll be worth the wait.*
+*Portfolio? Currently compiling in stealth mode — stay tuned, because when it drops, it'll be worth the wait.*
 
 <br clear="right" />
 
 <p align="center">
-  <strong><em>🏛️ Studying at Karnavati University</em></strong><br/>
-  <strong><em>🏆 Competitor in HackBaroda</em></strong><br/>
-  <strong><em>🛡️ Building Zero-Dependency Security Tools</em></strong><br/>
-  <strong><em>⏳ Portfolio Status: Worth the Wait</em></strong>
+  <img src="assets/kai-terminal.png" width="660" alt="kai@karnavati terminal card" />
 </p>
 
 <h2 align="center">
-  <img src="assets/tech-icon.png" width="44" align="absmiddle" alt="code" />
+  <img src="assets/tech-icon.png" width="24" align="absmiddle" alt="code" />
   <em><strong>Technologies</strong></em>
 </h2>
 
@@ -66,7 +63,7 @@ As for my portfolio site? *It's currently compiling in stealth mode — stay tun
 </p>
 
 <h2 align="center">
-  <img src="assets/stats-icon.png" width="44" align="absmiddle" alt="Statistics" />
+  <img src="assets/stats-icon.png" width="24" align="absmiddle" alt="Statistics" />
   <em><strong>Statistics</strong></em>
 </h2>
 
