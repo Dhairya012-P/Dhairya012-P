@@ -26,11 +26,13 @@
 
 <img src="assets/who-am-i.jpg" align="right" width="200" alt="Who am I?" />
 
-> **Hello there! *I'm `KAI`* — a `B.Tech CS (Cyber Security)` student at `Karnavati University` who breaks problems down to first principles before reaching for heavy abstractions.**
+> **They call me `KAI`. `B.Tech Cyber Security` @ `Karnavati University`. Shipping zero-dependency network tools at 4 AM while my portfolio compiles in stealth.**
 
-I build **zero-dependency security tooling** and **full-stack applications**—currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (pure Python stdlib LAN discovery & Layer-2 auditing) alongside [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
+*Most tools wrap everything in 40 dependencies and call it a day. I like stripping layers off until it's just me, the OS, and raw logic.*
 
-*Portfolio? Currently compiling in stealth mode — stay tuned, because when it drops, it'll be worth the wait.*
+Currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (zero external packages, zero admin rights, full LAN + Layer-2 auditing) alongside [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
+
+*Portfolio URL? Still compiling in stealth mode. Refreshing won't make it deploy faster — probably.*
 
 <br clear="right" />
 
