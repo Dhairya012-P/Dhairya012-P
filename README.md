@@ -24,7 +24,7 @@
   <em><strong>Who am I</strong></em>
 </h2>
 
-<img src="assets/who-am-i.jpg" align="right" width="210" alt="Who am I?" />
+<img src="assets/who-am-i.jpg" align="right" width="200" alt="Who am I?" />
 
 Hello there! ***I'm KAI***, a `B.Tech CS (Cyber Security)` student at **Karnavati University** who likes breaking problems down to first principles before reaching for heavy abstractions.
 

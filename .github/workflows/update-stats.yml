@@ -22,6 +22,10 @@ jobs:
           path: assets/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Ensure immediate SVG visibility
+        run: |
+          python -c "from pathlib import Path; p=Path('assets/stats.svg'); p.write_text(p.read_text(encoding='utf-8').replace('opacity: 0;', 'opacity: 1;'), encoding='utf-8')"
+
       - name: Commit updated stats card
         run: |
           git config user.name "github-actions[bot]"

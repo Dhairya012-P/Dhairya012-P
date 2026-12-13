@@ -29,8 +29,8 @@
       .stat { font-size:12px; }
     }
     .stagger {
-      opacity: 0;
-      animation: fadeInAnimation 0.3s ease-in-out forwards;
+      opacity: 1;
+      animation: none;
     }
     .rank-text {
       font: 800 24px 'Segoe UI', Ubuntu, Sans-Serif; fill: #FFFFFF;
