@@ -14,6 +14,9 @@
   <a href="https://github.com/Dhairya012-P/Universal_Network_Scanner">
     <img src="https://img.shields.io/badge/FEATURED%3A%20NET%20SCANNER-000000?style=for-the-badge&logo=wireshark&logoColor=white" alt="Universal Network Scanner" />
   </a>
+  <a href="https://github.com/Dhairya012-P/Wifi-Workbench">
+    <img src="https://img.shields.io/badge/NEW%3A%20WIFI%20WORKBENCH-000000?style=for-the-badge&logo=python&logoColor=white" alt="Wifi-Workbench" />
+  </a>
   <a href="#who-am-i">
     <img src="https://img.shields.io/badge/PORTFOLIO%3A%20LOADING...-000000?style=for-the-badge" alt="Portfolio Coming Soon" />
   </a>
@@ -30,7 +33,7 @@
 
 *Most tools wrap everything in 40 dependencies and call it a day. I like stripping layers off until it's just me, the OS, and raw logic.*
 
-Currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (zero external packages, zero admin rights, full LAN + Layer-2 auditing) alongside [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
+Currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/Universal_Network_Scanner) (zero external packages, zero admin rights, full LAN + Layer-2 auditing) and [Wifi-Workbench](https://github.com/Dhairya012-P/Wifi-Workbench) (incremental Zenmap + Npcap Wireshark internals from first principles) alongside [Breathwise-AI](https://github.com/Dhairya012-P/Breathwise-AI) and [HackBaroda](https://github.com/Dhairya012-P/HackBaroda).
 
 *Portfolio URL? Still compiling in stealth mode. Refreshing won't make it deploy faster — probably.*
 
@@ -39,6 +42,15 @@ Currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/U
 <p align="center">
   <img src="assets/kai-terminal.png" width="660" alt="kai@karnavati terminal card" />
 </p>
+
+<h2 align="center">
+  <em><strong>Active Security Builds</strong></em>
+</h2>
+
+| Project | Focus | Stack |
+|---|---|---|
+| [**Universal_Network_Scanner**](https://github.com/Dhairya012-P/Universal_Network_Scanner) | Cross-platform LAN discovery, ARP spoof check, OUI & randomized MAC flags, Trusted Baseline (`v0.3-draft3`) | 100% Python Stdlib · Web + Tkinter + CLI |
+| [**Wifi-Workbench**](https://github.com/Dhairya012-P/Wifi-Workbench) | Step-by-step **Zenmap** (`socket.connect_ex` port states) + **Wireshark** (`ctypes` → Npcap live packet counter) workbench | Pure Python Stdlib · `ctypes` + Npcap |
 
 <h2 align="center">
   <img src="assets/tech-icon.png" width="24" align="absmiddle" alt="code" />
