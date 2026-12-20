@@ -50,7 +50,7 @@ Currently shipping [Universal Network Scanner](https://github.com/Dhairya012-P/U
 | Project | Focus | Stack |
 |---|---|---|
 | [**Universal_Network_Scanner**](https://github.com/Dhairya012-P/Universal_Network_Scanner) | Cross-platform LAN discovery, ARP spoof check, OUI & randomized MAC flags, Trusted Baseline (`v0.3-draft3`) | 100% Python Stdlib · Web + Tkinter + CLI |
-| [**Wifi-Workbench**](https://github.com/Dhairya012-P/Wifi-Workbench) | Step-by-step **Zenmap** (`socket.connect_ex` port states) + **Wireshark** (`ctypes` → Npcap live packet counter) workbench | Pure Python Stdlib · `ctypes` + Npcap |
+| [**Wifi-Workbench**](https://github.com/Dhairya012-P/Wifi-Workbench) | Pure-stdlib **Zenmap Steps 1–3** (ports, banners & exposure rating) + **Wireshark Steps 1–4** (live capture, decoding, TCP streams, cleartext alerts & `.pcap` I/O) (`v0.2.0-workbench`) | Pure Python Stdlib · `struct` + `ctypes` + Npcap |
 
 <h2 align="center">
   <img src="assets/tech-icon.png" width="24" align="absmiddle" alt="code" />
